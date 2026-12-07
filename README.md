@@ -3,11 +3,9 @@
 
 I'm a BSc Economics graduate from the University of Nottingham, where I achieved a 2:1. The part I enjoyed most was the data. Give me a pile of figures and a question, and I'll keep going until I find the pattern, then explain it so anyone can follow.
 
-- 🔭 **Working on:** a Level 3 Data Technician Skills Bootcamp with Leep Talent, finishing in November 2026
 - 🏃‍♀️ **Latest project:** I turned three years of my own running data into a 12-page data story ([see below](#-featured-project-what-200-runs-taught-me-about-getting-faster))
 - 🌱 **Learning:** Python and pandas, adding to SQL, Excel, Tableau, Power BI and Azure
 - 🎓 **At university:** I asked whether tourism affects how democratic a country is, using panel data on 113 countries and fixed-effects models in Stata
-- 🎯 **Looking for:** a graduate role working with data and figures every day, where getting the numbers right and explaining them clearly matters
 - 🏃 **Away from the screen:** half marathon training, padel, pickleball and hiking. I spent four months travelling across South America and picked up basic Spanish
 - ⚡ **Fun fact:** my cat Percy is polydactyl, so he has extra toes. He's the only outlier I'd never remove from a dataset 🐾
 
